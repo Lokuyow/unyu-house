@@ -12,12 +12,12 @@
 	"devDependencies": {
 		"@emoji-mart/data": "^1.1.2",
 		"@sveltejs/adapter-auto": "^2.0.0",
-		"@sveltejs/kit": "^1.25.2",
+		"@sveltejs/kit": "^1.30.4",
 		"@types/emoji-mart": "^3.0.10",
 		"emoji-mart": "^5.5.2",
 		"nostr-tools": "^1.17.0",
-		"svelte": "^4.2.1",
-		"svelte-check": "^3.5.2",
+		"svelte": "^5.63.0",
+		"svelte-check": "^3.8.6",
 		"tslib": "^2.4.1",
 		"typescript": "^5.2.2",
 		"vite": "^4.4.11"
