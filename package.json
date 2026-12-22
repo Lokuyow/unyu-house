@@ -11,8 +11,8 @@
 	},
 	"devDependencies": {
 		"@emoji-mart/data": "^1.1.2",
-		"@sveltejs/adapter-auto": "^2.0.0",
-		"@sveltejs/kit": "^1.25.2",
+		"@sveltejs/adapter-auto": "^10.0.0",
+		"@sveltejs/kit": "^3.6.0",
 		"@types/emoji-mart": "^3.0.10",
 		"emoji-mart": "^5.5.2",
 		"nostr-tools": "^1.17.0",
